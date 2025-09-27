@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>测试店铺选择功能</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 p-8">
+    <div class="max-w-2xl mx-auto bg-white rounded-lg shadow-lg p-6">
+        <h1 class="text-2xl font-bold mb-6 text-center">店铺选择功能测试</h1>
+        
+        <div class="mb-4">
+            <p class="text-sm text-gray-600 mb-2">请访问应用首页查看店铺选择器：</p>
+            <p class="text-lg font-medium">
+                <a href="http://localhost:3003" target="_blank" class="text-blue-600 hover:text-blue-800 underline">
+                    打开 OZON ERP 应用 (localhost:3003)
+                </a>
+            </p>
+        </div>
+        
+        <div class="bg-green-50 border border-green-200 rounded-lg p-4">
+            <h2 class="text-lg font-semibold text-green-800 mb-2">预期结果：</h2>
+            <ul class="list-disc list-inside text-green-700 space-y-1">
+                <li>首页应显示店铺选择下拉框</li>
+                <li>下拉框应包含：所有店铺、船舶、Lingrun店铺、铭心店铺</li>
+                <li>可以切换选择不同的店铺</li>
+                <li>浏览器控制台应显示成功加载店铺的日志</li>
+            </ul>
+        </div>
+        
+        <div class="mt-4 p-4 bg-blue-50 border border-blue-200 rounded-lg">
+            <h2 class="text-lg font-semibold text-blue-800 mb-2">调试信息：</h2>
+            <p class="text-blue-700">打开浏览器开发者工具的控制台，查看店铺加载日志</p>
+        </div>
+    </div>
+</body>
+</html>

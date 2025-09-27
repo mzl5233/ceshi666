@@ -1,0 +1,68 @@
+# Cloudflare Workers 配置文件
+# 用于 OZON ERP 工具的后端服务
+
+name = "ozon-erp-api"
+main = "workers/index.ts"
+compatibility_date = "2024-09-05"
+compatibility_flags = [ "nodejs_compat" ]
+
+# Workers 环境配置
+[vars]
+ENVIRONMENT = "development"
+OZON_API_BASE_URL = "https://api-seller.ozon.ru"
+OZON_PERFORMANCE_API_BASE_URL = "https://api-performance.ozon.ru"
+
+# 生产环境变量（需要在 Cloudflare Dashboard 中设置）
+# OZON_STORE_1_ID = "your_store_id"
+# OZON_STORE_1_NAME = "Your Store Name"  
+# OZON_STORE_1_CLIENT_ID = "your_client_id"
+# OZON_STORE_1_API_KEY = "your_api_key"
+# OZON_STORE_1_ADS_CLIENT_ID = "your_ads_client_id"
+# OZON_STORE_1_ADS_API_KEY = "your_ads_api_key"
+
+# D1 数据库绑定
+[[d1_databases]]
+binding = "DB"
+database_name = "ozon-erp-db"
+database_id = "your-d1-database-id"  # 创建数据库后需要替换
+
+# KV 存储绑定
+[[kv_namespaces]]
+binding = "CACHE"
+id = "your-cache-kv-id"  # 创建 KV 命名空间后需要替换
+
+[[kv_namespaces]]
+binding = "CONFIG"
+id = "your-config-kv-id"  # 创建 KV 命名空间后需要替换
+
+# 开发环境配置
+[env.development]
+[env.development.vars]
+ENVIRONMENT = "development"
+
+# 预发布环境配置
+[env.staging]
+[env.staging.vars]
+ENVIRONMENT = "staging"
+
+# 生产环境配置
+[env.production]
+[env.production.vars]
+ENVIRONMENT = "production"
+
+# 构建配置
+[build]
+command = "npm run build:workers"
+
+# 路由配置（自定义域名时使用）
+# [[routes]]
+# pattern = "api.your-domain.com/*"
+# zone_name = "your-domain.com"
+
+# 限制配置
+[limits]
+cpu_ms = 30000  # 30秒 CPU 时间限制
+
+# 监控和日志
+[observability]
+enabled = true

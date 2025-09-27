@@ -1,0 +1,1123 @@
+ cdn.tailwindcss.com should not be used in production. To use Tailwind CSS in production, install it as a PostCSS plugin or use the Tailwind CLI: https://tailwindcss.com/docs/installation
+（匿名） @ （索引）:64
+ Download the React DevTools for a better development experience: https://react.dev/link/react-devtools
+ 📦 订单缓存管理器初始化成功
+ ✅ 从环境变量加载店铺: 船舶 (ID: 1)
+ ✅ 从环境变量加载店铺: Lingrun店铺 (ID: 2)
+ ✅ 从环境变量加载店铺: 铭心店铺 (ID: 3)
+ 🏪 总计从环境变量加载 3 个店铺
+ ✅ 从环境变量加载店铺: 船舶 (ID: 1)
+ ✅ 从环境变量加载店铺: Lingrun店铺 (ID: 2)
+ ✅ 从环境变量加载店铺: 铭心店铺 (ID: 3)
+ 🏪 总计从环境变量加载 3 个店铺
+（索引）:1 [Intervention] Slow network is detected. See https://www.chromestatus.com/feature/5636954674692096 for more details. Fallback font will be used while loading: chrome-extension://fahhlhbhnmkjegdfoiadmnhcclidoflh/assets/fonts/iconfont.woff
+ 🔄 API请求: 店铺[1:船舶] -> seller/v3/product/list
+ ✅ API响应成功: 店铺[1:船舶] -> seller/v3/product/list
+ 🔄 API请求: 店铺[1:船舶] -> seller/v3/product/info/stocks
+ 🔄 API请求: 店铺[1:船舶] -> seller/v4/product/info/prices
+:3004/proxy:1  Failed to load resource: the server responded with a status of 404 (Not Found)
+:3004/proxy:1  Failed to load resource: the server responded with a status of 404 (Not Found)
+ ✅ 从环境变量加载店铺: 船舶 (ID: 1)
+ ✅ 从环境变量加载店铺: Lingrun店铺 (ID: 2)
+ ✅ 从环境变量加载店铺: 铭心店铺 (ID: 3)
+ 🏪 总计从环境变量加载 3 个店铺
+ ✅ 从环境变量加载店铺: 船舶 (ID: 1)
+ ✅ 从环境变量加载店铺: Lingrun店铺 (ID: 2)
+ ✅ 从环境变量加载店铺: 铭心店铺 (ID: 3)
+ 🏪 总计从环境变量加载 3 个店铺
+ 🔄 初始化店铺选择: 船舶(1)
+ 🔄 初始化店铺选择: 船舶(1)
+ 📦 加载店铺缓存数据: 船舶(1)
+ 📦 店铺[船舶]未找到缓存
+ 📦 总计加载 0 个订单，0/1 店铺有缓存
+ 🔄 强制获取订单数据: 船舶(1)
+ 🔄 获取店铺[船舶]订单数据
+ 🔄 从API获取订单数据: 店铺[1:船舶]
+ 🔄 API请求: 店铺[1:船舶] -> seller/v3/posting/fbs/list
+ ✅ API响应成功: 店铺[1:船舶] -> seller/v3/posting/fbs/list
+ 📦 订单缓存成功: orders_1_qthlwk, 大小: 28.14KB
+ 📦 订单数据已缓存: 店铺[1:船舶], 订单数: 8
+ API Response for 船舶: Object
+ ✅ 店铺[船舶]获取 8 个订单
+ First order: Object
+ First order products: Array(1)
+ First order full structure: {
+  "posting_number": "65858977-0179-1",
+  "order_id": 30548243489,
+  "order_number": "65858977-0179",
+  "status": "delivering",
+  "delivery_method": {
+    "id": 4166587,
+    "name": "CEL Standard Premium Big CEL Standard Premium Big PUDO CEL 标准高客单价大件到点 Baoding",
+    "warehouse_id": 1020002493666000,
+    "warehouse": "CEL综合仓",
+    "tpl_provider_id": 1176,
+    "tpl_provider": "CEL Standard Premium Big "
+  },
+  "tracking_number": "65858977-0179-1",
+  "tpl_integration_type": "aggregator",
+  "in_process_at": "2025-08-31T12:42:42Z",
+  "shipment_date": "2025-09-06T09:00:00Z",
+  "delivering_date": "2025-09-04T09:17:24Z",
+  "cancellation": {
+    "cancel_reason_id": 0,
+    "cancel_reason": "",
+    "cancellation_type": "",
+    "cancelled_after_ship": false,
+    "affect_cancellation_rating": false,
+    "cancellation_initiator": ""
+  },
+  "customer": {
+    "customer_id": 65858977,
+    "customer_email": "",
+    "phone": "",
+    "address": {
+      "address_tail": "188734, Россия, Ленинградская область, Приозерский район, Запорожское сельское поселение, деревня Удальцово, 4-й квартал, 1А",
+      "city": "",
+      "comment": "",
+      "country": "Россия",
+      "district": "Приозерский",
+      "region": "Ленинградская",
+      "zip_code": "188734",
+      "latitude": 60.58616638,
+      "longitude": 30.41399193,
+      "pvz_code": 12619430,
+      "provider_pvz_code": ""
+    },
+    "name": "Ольга Заборская"
+  },
+  "products": [
+    {
+      "price": "2399.0000",
+      "offer_id": "KCXZZ",
+      "name": "Стол для лодки с 4 подстаканниками, съемный, прямоугольный, для кемперов и яхт",
+      "sku": 2238855196,
+      "quantity": 1,
+      "currency_code": "CNY",
+      "is_blr_traceable": false,
+      "is_marketplace_buyout": false,
+      "imei": []
+    }
+  ],
+  "addressee": {
+    "name": "Заборская Ольга ",
+    "phone": ""
+  },
+  "barcodes": null,
+  "analytics_data": {
+    "region": "Ленинградская Область",
+    "city": "",
+    "delivery_type": "PVZ",
+    "is_premium": false,
+    "payment_type_group_name": "Ozon Карта",
+    "warehouse_id": 1020002493666000,
+    "warehouse": "CEL综合仓",
+    "tpl_provider_id": 1176,
+    "tpl_provider": "CEL Standard Premium Big ",
+    "delivery_date_begin": "2025-09-29T21:00:00Z",
+    "delivery_date_end": "2025-10-09T20:59:00Z",
+    "is_legal": false
+  },
+  "financial_data": {
+    "products": [
+      {
+        "commission_amount": 0,
+        "commission_percent": 0,
+        "payout": 0,
+        "product_id": 2238855196,
+        "old_price": 4800,
+        "price": 2399,
+        "total_discount_value": 2401,
+        "total_discount_percent": 50.02,
+        "actions": [
+          "Округление",
+          "Системная виртуальная скидка селлера Россия (CNY)",
+          "Эластичный бустинг. Без ограничения срока действия",
+          "Скидка (за счет Озон) - DD GLOBAL SKU CNY сет 1",
+          "Скидка (за счет Озон) - OA GLOBAL SKU CNY  сет 2"
+        ],
+        "quantity": 1,
+        "currency_code": "RUB",
+        "customer_currency_code": "RUB",
+        "customer_price": 21955
+      }
+    ],
+    "cluster_from": "",
+    "cluster_to": ""
+  },
+  "is_express": false,
+  "requirements": {
+    "products_requiring_gtd": [],
+    "products_requiring_country": [],
+    "products_requiring_mandatory_mark": [],
+    "products_requiring_rnpt": [],
+    "products_requiring_jw_uin": [],
+    "products_requiring_change_country": [],
+    "products_requiring_imei": [],
+    "products_requiring_weight": []
+  },
+  "parent_posting_number": "",
+  "available_actions": [
+    "cancel",
+    "click_track_number"
+  ],
+  "multi_box_qty": 1,
+  "is_multibox": false,
+  "substatus": "posting_on_way_to_city",
+  "prr_option": "",
+  "quantum_id": 0,
+  "tariffication": {
+    "current_tariff_rate": 0,
+    "current_tariff_type": "",
+    "current_tariff_charge": "",
+    "current_tariff_charge_currency_code": "",
+    "next_tariff_rate": 0,
+    "next_tariff_type": "",
+    "next_tariff_charge": "",
+    "next_tariff_starts_at": null,
+    "next_tariff_charge_currency_code": ""
+  },
+  "destination_place_id": 0,
+  "destination_place_name": "",
+  "is_presortable": false,
+  "pickup_code_verified_at": null,
+  "optional": {
+    "products_with_possible_mandatory_mark": []
+  },
+  "legal_info": {
+    "company_name": "",
+    "inn": "",
+    "kpp": ""
+  }
+}
+ ✅ 总计获取 8 个订单
+ 🖼️ 共有 8 个商品需要额外获取图片信息
+ 🖼️ offer_id列表: Array(5)
+ 🖼️ 获取店铺[船舶] 8 个商品图片
+ 🖼️ 从API获取商品图片: 店铺[1:船舶], 商品数: 8
+ 🖼️ API请求体: {
+  "filter": {
+    "offer_id": [
+      "KCXZZ",
+      "CYXST-3jie",
+      "CTTC-330",
+      "SY-chongqi",
+      "WBSJGB-chuan",
+      "CWJZJ",
+      "HQS-hei",
+      "JQFZJ-3"
+    ],
+    "visibility": "ALL"
+  },
+  "limit": 8,
+  "sort_dir": "ASC"
+}
+ 🔄 API请求: 店铺[1:船舶] -> seller/v4/product/info/attributes
+ ✅ API响应成功: 店铺[1:船舶] -> seller/v4/product/info/attributes
+ 🖼️ API响应: [
+  {
+    "id": 1740786783,
+    "barcode": "OZN2115888088",
+    "name": "Прицеп предназначен для перевозки надувных лодок и штурмовых катеров весом 190 кг длиной 3,3 метра и выше,Подходит для ручного вытягивания",
+    "offer_id": "CTTC-330",
+    "height": 160,
+    "depth": 1250,
+    "width": 450,
+    "dimension_unit": "mm",
+    "weight": 24000,
+    "weight_unit": "g",
+    "description_category_id": 17029003,
+    "type_id": 970861825,
+    "primary_image": "https://cdn1.ozone.ru/s3/multimedia-1-m/7878232570.jpg",
+    "model_info": {
+      "model_id": 568822469,
+      "count": 6
+    },
+    "images": [
+      "https://cdn1.ozone.ru/s3/multimedia-1-x/7530473661.jpg",
+      "https://cdn1.ozone.ru/s3/multimedia-1-5/7530473309.jpg",
+      "https://cdn1.ozone.ru/s3/multimedia-1-v/7530473623.jpg",
+      "https://cdn1.ozone.ru/s3/multimedia-1-5/7530473345.jpg",
+      "https://cdn1.ozone.ru/s3/multimedia-1-a/7530473530.jpg",
+      "https://cdn1.ozone.ru/s3/multimedia-1-4/7530473416.jpg",
+      "https://cdn1.ozone.ru/s3/multimedia-1-t/7530473261.jpg",
+      "https://cdn1.ozone.ru/s3/multimedia-1-o/7530473328.jpg",
+      "https://cdn1.ozone.ru/s3/multimedia-1-a/7530473458.jpg",
+      "https://cdn1.ozone.ru/s3/multimedia-1-9/7530473277.jpg",
+      "https://cdn1.ozone.ru/s3/multimedia-1-d/7530473317.jpg",
+      "https://cdn1.ozone.ru/s3/multimedia-1-j/7530473503.jpg",
+      "https://cdn1.ozone.ru/s3/multimedia-1-z/7530473555.jpg"
+    ],
+    "pdf_list": [],
+    "attributes": [
+      {
+        "id": 85,
+        "complex_id": 0,
+        "values": [
+          {
+            "dictionary_value_id": 126745801,
+            "value": "Нет бренда"
+          }
+        ]
+      },
+      {
+        "id": 9048,
+        "complex_id": 0,
+        "values": [
+          {
+            "dictionary_value_id": 0,
+            "value": "CTTC"
+          }
+        ]
+      },
+      {
+        "id": 23171,
+        "complex_id": 0,
+        "values": [
+          {
+            "dictionary_value_id": 0,
+            "value": "#тележка #прицеп #лодка #транспортировка #перемещение #пневмоколесо #прицепдлялодки #стальнойприцеп #лодочныйприцеп #транспортировкалодки #прочнаясталь #резиновыешины #усиленнаяконструкция #грузоподъемность #надувныешины #защиталодки #peryлируемыйприцеп #универсальныйтрейлер #противоскользящиепрокладки #нержавеющийкрепеж #транспортировкасудна #внедорожныйтрейлер #прицепсрезиновымипрокладками #трейлердлякатера #лодочныйприцепусиленный #прицепдляхранениялодки #легкаясборка #удобноетранспортирование #отдыхнаводе #надёжнаязащита"
+          }
+        ]
+      },
+      {
+        "id": 4191,
+        "complex_id": 0,
+        "values": [
+          {
+            "dictionary_value_id": 0,
+            "value": "Размер: 330 см в длину и 107 см в ширину, грузоподъемность 190 кг, подходит для штурмовых лодок длиной 3,3 метра и выше.<br/><br/>Назначение: Помогает быстро перемещать легкие прицепы, моторные лодки, многоцелевые прицепы и прицепы для реактивных мотоциклов для эксплуатации в небольших помещениях.<br/><br/>Простота в эксплуатации: удлиненная ручка обеспечивает достаточный рычаг, а пневматическая шина диаметром 38 см поддерживает давление, обеспечивая плавное вращение шины и простоту в эксплуатации.Подходит для ручного вытягивания, без подшипников, не подходит для присоединения к транспортному средству.<br/><br/>Отличный подарок: преподнесите его в качестве подарка на день рождения, праздник или на Новый год своим любимым друзьям, семье, одноклассникам и т.д.Им понравится этот неожиданный подарок, он заставит их почувствовать себя счастливыми и доставит им огромное удовольствие.<br/><br/>Прочный материал: изготовлен из высокопрочной стальной пластины с прочным порошковым покрытием, износостойкий и коррозионностойкий, может использоваться без технического обслуживания в течение многих лет."
+          }
+        ]
+      },
+      {
+        "id": 4385,
+        "complex_id": 0,
+        "values": [
+          {
+            "dictionary_value_id": 0,
+            "value": "1"
+          }
+        ]
+      },
+      {
+        "id": 7956,
+        "complex_id": 0,
+        "values": [
+          {
+            "dictionary_value_id": 0,
+            "value": "330"
+          }
+        ]
+      },
+      {
+        "id": 8416,
+        "complex_id": 0,
+        "values": [
+          {
+            "dictionary_value_id": 0,
+            "value": "107"
+          }
+        ]
+      },
+      {
+        "id": 10096,
+        "complex_id": 0,
+        "values": [
+          {
+            "dictionary_value_id": 61594,
+            "value": "светло-серый"
+          },
+          {
+            "dictionary_value_id": 970671251,
+            "value": "черный матовый"
+          }
+        ]
+      },
+      {
+        "id": 5309,
+        "complex_id": 0,
+        "values": [
+          {
+            "dictionary_value_id": 61969,
+            "value": "Нержавеющая сталь"
+          }
+        ]
+      },
+      {
+        "id": 22661,
+        "complex_id": 0,
+        "values": [
+          {
+            "dictio
+ 🖼️ 获取商品图片: offer_id[CTTC-330] -> https://cdn1.ozone.ru/s3/multimedia-1-m/7878232570.jpg
+ 🖼️ 获取商品图片: offer_id[CYXST-3jie] -> https://cdn1.ozone.ru/s3/multimedia-1-1/7558084297.jpg
+ 🖼️ 获取商品图片: offer_id[WBSJGB-chuan] -> https://cdn1.ozone.ru/s3/multimedia-1-5/7847324249.jpg
+ 🖼️ 获取商品图片: offer_id[SY-chongqi] -> https://cdn1.ozone.ru/s3/multimedia-1-6/7557683550.jpg
+ 🖼️ 获取商品图片: offer_id[JQFZJ-3] -> https://cdn1.ozone.ru/s3/multimedia-1-u/7572278658.jpg
+ 🖼️ 获取商品图片: offer_id[CWJZJ] -> https://cdn1.ozone.ru/s3/multimedia-1-1/7592756221.jpg
+ 🖼️ 获取商品图片: offer_id[KCXZZ] -> https://cdn1.ozone.ru/s3/multimedia-1-9/7595502381.jpg
+ 🖼️ 获取商品图片: offer_id[HQS-hei] -> https://cdn1.ozone.ru/s3/multimedia-1-c/7734529416.jpg
+ 🖼️ 总计获取 8 个商品图片
+ 🖼️ 总计获取 8 个商品图片
+ ✅ 选择所有店铺
+ 📦 加载店铺缓存数据: 船舶(1), Lingrun店铺(2), 铭心店铺(3)
+ 📦 订单缓存命中: orders_1_qthlwk, 数据时间: 2025/9/5 13:16:48
+ 📦 店铺[船舶]缓存命中: 8 个订单
+ 📦 店铺[Lingrun店铺]未找到缓存
+ 📦 店铺[铭心店铺]未找到缓存
+ 📦 总计加载 8 个订单，1/3 店铺有缓存
+ 🔍 获取订单详细信息: 0140654747-0091-1
+ 🔄 API请求: 店铺[1:船舶] -> seller/v3/posting/fbs/get
+ ✅ API响应成功: 店铺[1:船舶] -> seller/v3/posting/fbs/get
+ 详细订单信息: Object
+（索引）:1 Unchecked runtime.lastError: The message port closed before a response was received.
+ 📦 加载店铺缓存数据: 船舶(1), Lingrun店铺(2), 铭心店铺(3)
+ 📦 订单缓存命中: orders_1_qthlwk, 数据时间: 2025/9/5 13:16:48
+ 📦 店铺[船舶]缓存命中: 8 个订单
+ 📦 店铺[Lingrun店铺]未找到缓存
+ 📦 店铺[铭心店铺]未找到缓存
+ 📦 总计加载 8 个订单，1/3 店铺有缓存
+ 🔄 强制获取订单数据: 船舶(1), Lingrun店铺(2), 铭心店铺(3)
+ 🔄 获取店铺[船舶]订单数据
+ 🔄 从API获取订单数据: 店铺[1:船舶]
+ 🔄 API请求: 店铺[1:船舶] -> seller/v3/posting/fbs/list
+ ✅ API响应成功: 店铺[1:船舶] -> seller/v3/posting/fbs/list
+ 📦 订单缓存成功: orders_1_qthlwk, 大小: 28.14KB
+ 📦 订单数据已缓存: 店铺[1:船舶], 订单数: 8
+ API Response for 船舶: Object
+ ✅ 店铺[船舶]获取 8 个订单
+ First order: Object
+ First order products: Array(1)
+ First order full structure: {
+  "posting_number": "65858977-0179-1",
+  "order_id": 30548243489,
+  "order_number": "65858977-0179",
+  "status": "delivering",
+  "delivery_method": {
+    "id": 4166587,
+    "name": "CEL Standard Premium Big CEL Standard Premium Big PUDO CEL 标准高客单价大件到点 Baoding",
+    "warehouse_id": 1020002493666000,
+    "warehouse": "CEL综合仓",
+    "tpl_provider_id": 1176,
+    "tpl_provider": "CEL Standard Premium Big "
+  },
+  "tracking_number": "65858977-0179-1",
+  "tpl_integration_type": "aggregator",
+  "in_process_at": "2025-08-31T12:42:42Z",
+  "shipment_date": "2025-09-06T09:00:00Z",
+  "delivering_date": "2025-09-04T09:17:24Z",
+  "cancellation": {
+    "cancel_reason_id": 0,
+    "cancel_reason": "",
+    "cancellation_type": "",
+    "cancelled_after_ship": false,
+    "affect_cancellation_rating": false,
+    "cancellation_initiator": ""
+  },
+  "customer": {
+    "customer_id": 65858977,
+    "customer_email": "",
+    "phone": "",
+    "address": {
+      "address_tail": "188734, Россия, Ленинградская область, Приозерский район, Запорожское сельское поселение, деревня Удальцово, 4-й квартал, 1А",
+      "city": "",
+      "comment": "",
+      "country": "Россия",
+      "district": "Приозерский",
+      "region": "Ленинградская",
+      "zip_code": "188734",
+      "latitude": 60.58616638,
+      "longitude": 30.41399193,
+      "pvz_code": 12619430,
+      "provider_pvz_code": ""
+    },
+    "name": "Ольга Заборская"
+  },
+  "products": [
+    {
+      "price": "2399.0000",
+      "offer_id": "KCXZZ",
+      "name": "Стол для лодки с 4 подстаканниками, съемный, прямоугольный, для кемперов и яхт",
+      "sku": 2238855196,
+      "quantity": 1,
+      "currency_code": "CNY",
+      "is_blr_traceable": false,
+      "is_marketplace_buyout": false,
+      "imei": []
+    }
+  ],
+  "addressee": {
+    "name": "Заборская Ольга ",
+    "phone": ""
+  },
+  "barcodes": null,
+  "analytics_data": {
+    "region": "Ленинградская Область",
+    "city": "",
+    "delivery_type": "PVZ",
+    "is_premium": false,
+    "payment_type_group_name": "Ozon Карта",
+    "warehouse_id": 1020002493666000,
+    "warehouse": "CEL综合仓",
+    "tpl_provider_id": 1176,
+    "tpl_provider": "CEL Standard Premium Big ",
+    "delivery_date_begin": "2025-09-29T21:00:00Z",
+    "delivery_date_end": "2025-10-09T20:59:00Z",
+    "is_legal": false
+  },
+  "financial_data": {
+    "products": [
+      {
+        "commission_amount": 0,
+        "commission_percent": 0,
+        "payout": 0,
+        "product_id": 2238855196,
+        "old_price": 4800,
+        "price": 2399,
+        "total_discount_value": 2401,
+        "total_discount_percent": 50.02,
+        "actions": [
+          "Округление",
+          "Системная виртуальная скидка селлера Россия (CNY)",
+          "Эластичный бустинг. Без ограничения срока действия",
+          "Скидка (за счет Озон) - DD GLOBAL SKU CNY сет 1",
+          "Скидка (за счет Озон) - OA GLOBAL SKU CNY  сет 2"
+        ],
+        "quantity": 1,
+        "currency_code": "RUB",
+        "customer_currency_code": "RUB",
+        "customer_price": 21955
+      }
+    ],
+    "cluster_from": "",
+    "cluster_to": ""
+  },
+  "is_express": false,
+  "requirements": {
+    "products_requiring_gtd": [],
+    "products_requiring_country": [],
+    "products_requiring_mandatory_mark": [],
+    "products_requiring_rnpt": [],
+    "products_requiring_jw_uin": [],
+    "products_requiring_change_country": [],
+    "products_requiring_imei": [],
+    "products_requiring_weight": []
+  },
+  "parent_posting_number": "",
+  "available_actions": [
+    "cancel",
+    "click_track_number"
+  ],
+  "multi_box_qty": 1,
+  "is_multibox": false,
+  "substatus": "posting_on_way_to_city",
+  "prr_option": "",
+  "quantum_id": 0,
+  "tariffication": {
+    "current_tariff_rate": 0,
+    "current_tariff_type": "",
+    "current_tariff_charge": "",
+    "current_tariff_charge_currency_code": "",
+    "next_tariff_rate": 0,
+    "next_tariff_type": "",
+    "next_tariff_charge": "",
+    "next_tariff_starts_at": null,
+    "next_tariff_charge_currency_code": ""
+  },
+  "destination_place_id": 0,
+  "destination_place_name": "",
+  "is_presortable": false,
+  "pickup_code_verified_at": null,
+  "optional": {
+    "products_with_possible_mandatory_mark": []
+  },
+  "legal_info": {
+    "company_name": "",
+    "inn": "",
+    "kpp": ""
+  }
+}
+ 🔄 获取店铺[Lingrun店铺]订单数据
+ 🔄 从API获取订单数据: 店铺[2:Lingrun店铺]
+ 🔄 API请求: 店铺[2:Lingrun店铺] -> seller/v3/posting/fbs/list
+ ✅ API响应成功: 店铺[2:Lingrun店铺] -> seller/v3/posting/fbs/list
+ 📦 订单缓存成功: orders_2_qthlwk, 大小: 171.36KB
+ 📦 订单数据已缓存: 店铺[2:Lingrun店铺], 订单数: 49
+ API Response for Lingrun店铺: Object
+ ✅ 店铺[Lingrun店铺]获取 49 个订单
+ 🔄 获取店铺[铭心店铺]订单数据
+ 🔄 从API获取订单数据: 店铺[3:铭心店铺]
+ 🔄 API请求: 店铺[3:铭心店铺] -> seller/v3/posting/fbs/list
+ ✅ API响应成功: 店铺[3:铭心店铺] -> seller/v3/posting/fbs/list
+ 📦 订单缓存成功: orders_3_qthlwk, 大小: 52.15KB
+ 📦 订单数据已缓存: 店铺[3:铭心店铺], 订单数: 15
+ API Response for 铭心店铺: Object
+ ✅ 店铺[铭心店铺]获取 15 个订单
+ ✅ 总计获取 72 个订单
+ 🖼️ 共有 55 个商品需要额外获取图片信息
+ 🖼️ offer_id列表: Array(5)
+ 🖼️ 获取店铺[船舶] 55 个商品图片
+ 🖼️ 从API获取商品图片: 店铺[1:船舶], 商品数: 55
+ 🖼️ API请求体: {
+  "filter": {
+    "offer_id": [
+      "KCXZZ",
+      "CYXST-3jie",
+      "CTTC-330",
+      "SY-chongqi",
+      "WBSJGB-chuan",
+      "CWJZJ",
+      "HQS-hei",
+      "JQFZJ-3",
+      "NPWSBZ-Black-250",
+      "XCQ-01",
+      "STSN-B",
+      "YWFSQ-Smoke Go",
+      "BHX-heisetiao",
+      "XYQSJ",
+      "TXWQKK-08",
+      "ET-ddc-huangse",
+      "DDHYX-tongyong",
+      "ET-ddc-yellow",
+      "SMG-DJ-TH 3028C",
+      "ZTQH-HULU-heise",
+      "GRMY-R-155",
+      "NPWSBZ-White-350",
+      "TXW-sanjiao-HS",
+      "CLC-40",
+      "ET-ddc-baise",
+      "VI100-3/4",
+      "CDQ-SMG-3168",
+      "NJBTQH-4/4hei",
+      "GLQFHTK-Blue",
+      "ET-ddc-white",
+      "P80-30.100-81",
+      "TXWQKK-01",
+      "NPWSBZ-White-200",
+      "NPWSBZ-White-300",
+      "XTQGH",
+      "ZYSKS-yin",
+      "CZAZCG",
+      "ET-ddc-red",
+      "CZYSKS-zaohong",
+      "SNH-0035-12-bai",
+      "NPWSBZ-White-250",
+      "AZSHH",
+      "ESTWING-E3-16BLC",
+      "XKTQH-moshabai",
+      "2580219316-ULFv",
+      "LGX",
+      "NPWSB-hei2-500",
+      "2432866769-QAky",
+      "2580446939-7g8j",
+      "LWJ-2346039232HVIAFVBFEVATXN",
+      "JTXGQ-ISO10",
+      "2530231959-CAxo",
+      "YTJ",
+      "2538340155-IWPO",
+      "2607401498-kDiY"
+    ],
+    "visibility": "ALL"
+  },
+  "limit": 55,
+  "sort_dir": "ASC"
+}
+ 🔄 API请求: 店铺[1:船舶] -> seller/v4/product/info/attributes
+ ✅ API响应成功: 店铺[1:船舶] -> seller/v4/product/info/attributes
+ 🖼️ API响应: [
+  {
+    "id": 1564446479,
+    "barcode": "OZN1992244757",
+    "name": "электромобиль детский с пультом",
+    "offer_id": "ET-ddc-huangse",
+    "height": 485,
+    "depth": 780,
+    "width": 540,
+    "dimension_unit": "mm",
+    "weight": 6950,
+    "weight_unit": "g",
+    "description_category_id": 63444126,
+    "type_id": 92977,
+    "primary_image": "https://cdn1.ozone.ru/s3/multimedia-1-i/7517815002.jpg",
+    "model_info": {
+      "model_id": 562986317,
+      "count": 3
+    },
+    "images": [
+      "https://cdn1.ozone.ru/s3/multimedia-1-p/7517814901.jpg",
+      "https://cdn1.ozone.ru/s3/multimedia-1-m/7517814898.jpg",
+      "https://cdn1.ozone.ru/s3/multimedia-1-2/7517814878.jpg",
+      "https://cdn1.ozone.ru/s3/multimedia-1-o/7517814900.jpg",
+      "https://cdn1.ozone.ru/s3/multimedia-1-m/7517814862.jpg",
+      "https://cdn1.ozone.ru/s3/multimedia-1-l/7517814897.jpg",
+      "https://cdn1.ozone.ru/s3/multimedia-1-0/7517814876.jpg",
+      "https://cdn1.ozone.ru/s3/multimedia-1-r/7517814867.jpg",
+      "https://cdn1.ozone.ru/s3/multimedia-1-h/7517814893.jpg",
+      "https://cdn1.ozone.ru/s3/multimedia-1-7/7517814883.jpg",
+      "https://cdn1.ozone.ru/s3/multimedia-1-8/7517814884.jpg",
+      "https://cdn1.ozone.ru/s3/multimedia-1-e/7517814890.jpg"
+    ],
+    "pdf_list": [],
+    "attributes": [
+      {
+        "id": 85,
+        "complex_id": 0,
+        "values": [
+          {
+            "dictionary_value_id": 126745801,
+            "value": "Нет бренда"
+          }
+        ]
+      },
+      {
+        "id": 9048,
+        "complex_id": 0,
+        "values": [
+          {
+            "dictionary_value_id": 0,
+            "value": "CC2501"
+          }
+        ]
+      },
+      {
+        "id": 23171,
+        "complex_id": 0,
+        "values": [
+          {
+            "dictionary_value_id": 0,
+            "value": "#электромобиль_детский #машина_детская_электромобиль #подарок_на_день_рождения"
+          }
+        ]
+      },
+      {
+        "id": 4191,
+        "complex_id": 0,
+        "values": [
+          {
+            "dictionary_value_id": 0,
+            "value": "**Название продукта:** Электрический детский картинг для малышей\n\n**Краткое описание:**\nНаш электрический картинг создан специально для детей в возрасте от 2 до 6 лет, предоставляя безопасное и забавное заездное время со скоростью 2-3 миля в час. Это идеальный подарок для вашего малыша, чтобы почувствовать увлекшение вождения собственного автомобиля.\n\n**Особенности:**\n- **Безопасность и развлекательность:** Дизайн картинга учитывает безопасность, снабженный низкой скоростью, чтобы дети могли наслаждаться ездой без опасения.\n- **Складной и портативный дизайн:** Картинг может быть легко сложен и развернут всего в одном простом шаге, что обеспечивает удобную транспортировку и хранение.\n- **Батарейное питание и простота управления:** Электрический детский автомобиль работает от 6-вольтной батареи и оснащён рулем, который обеспечивает простую навигацию для малых водителей.\n- **Интерактивные светодиодные огни, музыка и звуки:** Для дополнительного развлечения, игральная машина оснащена яркими светодиодными лампами, гудком, музыкой и сиреневыми звуками.\n- **Улучшенные безопасностные функции:** Электрический детский автомобиль с прочным каркасом и четырьмя износостойкими колесами обеспечивает стабильность на дороге.\n- **Родительский контроль:** Набор устройств с функцией родительского контроля, позволяющий родителям настроить ограничения по скорости и дистанции, а также отключать звуковые эффекты, для дополнительной безопасности и комфорта.\n\n**Преимущества:**\n- Наш электрический картинг оснащён родительским контрольным панелем, что дает возможность легко управлять параметрами езды и обеспечивает дополнительную безопасность.\n- Модель с легкой системой складывания, идеальной для экономии пространства и удобства хранения.\n- Интерактивные функции, включая свет и звук, делают поездку более захватывающей и забавной для детей.\n- Надежная конструкция и износостойкие колеса для обеспечения безопасности и долговечности.\n\n\nСделайте ваших детей счастливыми с нашим электрическим картингом, который сочетает в себе безопасность, удобство, развлекательные функции и родительский контроль. Закажите сегодня и подарите детям незабываемые впечатления от вождения!\n"
+          }
+        ]
+      },
+      {
+        "id": 11254,
+        "complex_id": 0,
+        "values": [
+          {
+            "dictionary_value_id": 0,
+            "value": "{\n  \"content\": [\n    {\n      \"widgetName\": \"raShowcase\",\n      \"type\": \"chess\",\n      \"blocks\": [\n        {\n          \"img\": {\n            \"src\": \"https://cdn1.ozone.ru/s3/multimedia-1-e/7114539110.jpg\",\n            \"srcMobile\": \"https://cdn1.ozone.ru/s3/multimedia-1-e/7114539110.jpg\",\n            \"alt\": \"\",\n            \"position\": \"to_the_edge\",\n            \"positionMobile\": \"to_the_edge\",\n            \"widthMobile\": 1600,\n            \"heightMobile\": 1600\n          },\n       
+ 🖼️ 获取商品图片: offer_id[ET-ddc-huangse] -> https://cdn1.ozone.ru/s3/multimedia-1-i/7517815002.jpg
+ 🖼️ 获取商品图片: offer_id[ET-ddc-baise] -> https://cdn1.ozone.ru/s3/multimedia-1-7/7517814991.jpg
+ 🖼️ 获取商品图片: offer_id[CTTC-330] -> https://cdn1.ozone.ru/s3/multimedia-1-m/7878232570.jpg
+ 🖼️ 获取商品图片: offer_id[CYXST-3jie] -> https://cdn1.ozone.ru/s3/multimedia-1-1/7558084297.jpg
+ 🖼️ 获取商品图片: offer_id[WBSJGB-chuan] -> https://cdn1.ozone.ru/s3/multimedia-1-5/7847324249.jpg
+ 🖼️ 获取商品图片: offer_id[SY-chongqi] -> https://cdn1.ozone.ru/s3/multimedia-1-6/7557683550.jpg
+ 🖼️ 获取商品图片: offer_id[JQFZJ-3] -> https://cdn1.ozone.ru/s3/multimedia-1-u/7572278658.jpg
+ 🖼️ 获取商品图片: offer_id[CWJZJ] -> https://cdn1.ozone.ru/s3/multimedia-1-1/7592756221.jpg
+ 🖼️ 获取商品图片: offer_id[KCXZZ] -> https://cdn1.ozone.ru/s3/multimedia-1-9/7595502381.jpg
+ 🖼️ 获取商品图片: offer_id[HQS-hei] -> https://cdn1.ozone.ru/s3/multimedia-1-c/7734529416.jpg
+ 🖼️ 总计获取 10 个商品图片
+ 🖼️ 获取店铺[Lingrun店铺] 55 个商品图片
+ 🖼️ 从API获取商品图片: 店铺[2:Lingrun店铺], 商品数: 55
+ 🖼️ API请求体: {
+  "filter": {
+    "offer_id": [
+      "KCXZZ",
+      "CYXST-3jie",
+      "CTTC-330",
+      "SY-chongqi",
+      "WBSJGB-chuan",
+      "CWJZJ",
+      "HQS-hei",
+      "JQFZJ-3",
+      "NPWSBZ-Black-250",
+      "XCQ-01",
+      "STSN-B",
+      "YWFSQ-Smoke Go",
+      "BHX-heisetiao",
+      "XYQSJ",
+      "TXWQKK-08",
+      "ET-ddc-huangse",
+      "DDHYX-tongyong",
+      "ET-ddc-yellow",
+      "SMG-DJ-TH 3028C",
+      "ZTQH-HULU-heise",
+      "GRMY-R-155",
+      "NPWSBZ-White-350",
+      "TXW-sanjiao-HS",
+      "CLC-40",
+      "ET-ddc-baise",
+      "VI100-3/4",
+      "CDQ-SMG-3168",
+      "NJBTQH-4/4hei",
+      "GLQFHTK-Blue",
+      "ET-ddc-white",
+      "P80-30.100-81",
+      "TXWQKK-01",
+      "NPWSBZ-White-200",
+      "NPWSBZ-White-300",
+      "XTQGH",
+      "ZYSKS-yin",
+      "CZAZCG",
+      "ET-ddc-red",
+      "CZYSKS-zaohong",
+      "SNH-0035-12-bai",
+      "NPWSBZ-White-250",
+      "AZSHH",
+      "ESTWING-E3-16BLC",
+      "XKTQH-moshabai",
+      "2580219316-ULFv",
+      "LGX",
+      "NPWSB-hei2-500",
+      "2432866769-QAky",
+      "2580446939-7g8j",
+      "LWJ-2346039232HVIAFVBFEVATXN",
+      "JTXGQ-ISO10",
+      "2530231959-CAxo",
+      "YTJ",
+      "2538340155-IWPO",
+      "2607401498-kDiY"
+    ],
+    "visibility": "ALL"
+  },
+  "limit": 55,
+  "sort_dir": "ASC"
+}
+ 🔄 API请求: 店铺[2:Lingrun店铺] -> seller/v4/product/info/attributes
+ ✅ API响应成功: 店铺[2:Lingrun店铺] -> seller/v4/product/info/attributes
+ 🖼️ API响应: [
+  {
+    "id": 1235949120,
+    "barcode": "OZN1736617468",
+    "name": "Зимняя попона для лошадей, водонепроницаемая, 900D Оксфорд с хлопком, с капюшоном, размер 155 см",
+    "offer_id": "GRMY-R-155",
+    "height": 230,
+    "depth": 650,
+    "width": 330,
+    "dimension_unit": "mm",
+    "weight": 3100,
+    "weight_unit": "g",
+    "description_category_id": 77023805,
+    "type_id": 970713670,
+    "primary_image": "https://cdn1.ozone.ru/s3/multimedia-1-u/7880000970.jpg",
+    "model_info": {
+      "model_id": 448511555,
+      "count": 52
+    },
+    "images": [
+      "https://cdn1.ozone.ru/s3/multimedia-1-8/7880053112.jpg",
+      "https://cdn1.ozone.ru/s3/multimedia-1-o/7880053200.jpg",
+      "https://cdn1.ozone.ru/s3/multimedia-1-8/7109858276.jpg",
+      "https://cdn1.ozone.ru/s3/multimedia-1-j/7109858215.jpg",
+      "https://cdn1.ozone.ru/s3/multimedia-1-g/7109858104.jpg",
+      "https://cdn1.ozone.ru/s3/multimedia-1-6/7109858238.jpg",
+      "https://cdn1.ozone.ru/s3/multimedia-1-9/7109858241.jpg",
+      "https://cdn1.ozone.ru/s3/multimedia-1-x/7880052957.jpg"
+    ],
+    "pdf_list": [],
+    "attributes": [
+      {
+        "id": 85,
+        "complex_id": 0,
+        "values": [
+          {
+            "dictionary_value_id": 126745801,
+            "value": "Нет бренда"
+          }
+        ]
+      },
+      {
+        "id": 9048,
+        "complex_id": 0,
+        "values": [
+          {
+            "dictionary_value_id": 0,
+            "value": "MT10221524"
+          }
+        ]
+      },
+      {
+        "id": 23171,
+        "complex_id": 0,
+        "values": [
+          {
+            "dictionary_value_id": 0,
+            "value": "#попона #лошадь #спорт #конныйспорт #конюшня #попона_для_лошади_зимняя #зимняя_попона_для_собак #попона_для_собак #попона_для_лошади_денниковая #флисовая_попона_для_лошади #попона_флисовая #попона_для_пони #попона_дождевая_для_лошади #фурнитура_для_попоны #попона_утепленная_дл #попона_на_молнии_для_кошек #попона_денниковая #попон #попона_прогулочная_для_лошади"
+          }
+        ]
+      },
+      {
+        "id": 4191,
+        "complex_id": 0,
+        "values": [
+          {
+            "dictionary_value_id": 0,
+            "value": "Эта зимняя попона - прекрасный выбор для обеспечения комфорта и защиты ваших лошадей. Она толстая и утепленная, с горловником, изготовлена из водонепроницаемой ткани 900D и имеет мягкий флис внутри. Подходит как для крупных лошадей, так и для жеребят, надежно защищая от дождя и холода."
+          }
+        ]
+      },
+      {
+        "id": 11254,
+        "complex_id": 0,
+        "values": [
+          {
+            "dictionary_value_id": 0,
+            "value": "{\n  \"content\": [\n    {\n      \"widgetName\": \"raShowcase\",\n      \"type\": \"chess\",\n      \"blocks\": [\n        {\n          \"img\": {\n            \"src\": \"https://cdn1.ozone.ru/s3/multimedia-1-u/7880000970.jpg\",\n            \"srcMobile\": \"https://cdn1.ozone.ru/s3/multimedia-1-u/7880000970.jpg\",\n            \"alt\": \"\",\n            \"position\": \"to_the_edge\",\n            \"positionMobile\": \"to_the_edge\",\n            \"widthMobile\": 1200,\n            \"heightMobile\": 1600\n          },\n          \"imgLink\": \"\",\n          \"title\": {\n            \"content\": [],\n            \"size\": \"size4\",\n            \"align\": \"left\",\n            \"color\": \"color1\"\n          },\n          \"text\": {\n            \"size\": \"size2\",\n            \"align\": \"left\",\n            \"color\": \"color1\",\n            \"content\": [\n              \"Измерение длины спины - наиболее точный метод! При выборе размера рекомендуем выбрать размер больше!\",\n              \"Не знаете, как измерить длину спины?\",\n              \"Ниже приведены размеры в соответствии с плечевой высотой обычного лошади:\",\n              \"125-й размер уплотненного покрывала: подходит для лошадей с плечевой высотой около 1.3 - 1.4 метра.\",\n              \"135-й размер уплотненного покрывала: подходит для лошадей с плечевой высотой около 1.4 - 1.5 метра.\",\n              \"145-й размер уплотненного покрывала: подходит для лошадей с плечевой высотой около 1.5 - 1.6 метра.\",\n              \"155-й размер уплотненного покрывала: подходит для лошадей с плечевой высотой около 1.6 - 1.7 метра.\"\n            ]\n          },\n          \"reverse\": false\n        }\n      ]\n    }\n  ],\n  \"version\": 0.3\n}"
+          }
+        ]
+      },
+      {
+        "id": 22390,
+        "complex_id": 0,
+        "values": [
+          {
+            "dictionary_value_id": 0,
+            "value": "horseware"
+          }
+        ]
+      },
+      {
+        "id": 12007,
+        "complex_id": 0,
+        "values": [
+          {
+            "dictionary_value_id": 970879738,
+            "value": "155"
+          }
+        ]
+      },
+      {
+        "id": 4065,
+        "complex_id": 0,
+        "values": [
+          {
+            "dictionary_value_id": 0,
+            "value": "155"
+          }
+        ]
+      },
+     
+ 🖼️ 获取商品图片: offer_id[GRMY-R-155] -> https://cdn1.ozone.ru/s3/multimedia-1-u/7880000970.jpg
+ 🖼️ 获取商品图片: offer_id[TXWQKK-08] -> https://cdn1.ozone.ru/s3/multimedia-1-x/7742347557.jpg
+ 🖼️ 获取商品图片: offer_id[TXWQKK-01] -> https://cdn1.ozone.ru/s3/multimedia-1-p/7742342401.jpg
+ 🖼️ 获取商品图片: offer_id[TXW-sanjiao-HS] -> https://cdn1.ozone.ru/s3/multimedia-1-4/7749207652.jpg
+ 🖼️ 获取商品图片: offer_id[ET-ddc-white] -> https://cdn1.ozone.ru/s3/multimedia-1-t/7393191797.jpg
+ 🖼️ 获取商品图片: offer_id[ET-ddc-yellow] -> https://cdn1.ozone.ru/s3/multimedia-1-o/7589362812.jpg
+ozonApi.ts:1263 🖼️ 获取商品图片: offer_id[ET-ddc-red] -> https://cdn1.ozone.ru/s3/multimedia-1-b/7589360783.jpg
+ozonApi.ts:1263 🖼️ 获取商品图片: offer_id[XKTQH-moshabai] -> https://cdn1.ozone.ru/s3/multimedia-1-g/7364700232.jpg
+ozonApi.ts:1263 🖼️ 获取商品图片: offer_id[ZYSKS-yin] -> https://cdn1.ozone.ru/s3/multimedia-1-i/7745780826.jpg
+ozonApi.ts:1263 🖼️ 获取商品图片: offer_id[DDHYX-tongyong] -> https://cdn1.ozone.ru/s3/multimedia-1-w/7205938808.jpg
+ozonApi.ts:1263 🖼️ 获取商品图片: offer_id[XCQ-01] -> https://cdn1.ozone.ru/s3/multimedia-1-t/7207196429.jpg
+ozonApi.ts:1263 🖼️ 获取商品图片: offer_id[XTQGH] -> https://cdn1.ozone.ru/s3/multimedia-1-v/7217258791.jpg
+ozonApi.ts:1263 🖼️ 获取商品图片: offer_id[ZTQH-HULU-heise] -> https://cdn1.ozone.ru/s3/multimedia-1-t/7748101361.jpg
+ozonApi.ts:1263 🖼️ 获取商品图片: offer_id[NJBTQH-4/4hei] -> https://cdn1.ozone.ru/s3/multimedia-1-j/7230225871.jpg
+ozonApi.ts:1263 🖼️ 获取商品图片: offer_id[CDQ-SMG-3168] -> https://cdn1.ozone.ru/s3/multimedia-1-k/7266632636.jpg
+ozonApi.ts:1263 🖼️ 获取商品图片: offer_id[SMG-DJ-TH 3028C] -> https://cdn1.ozone.ru/s3/multimedia-1-5/7249921169.jpg
+ozonApi.ts:1263 🖼️ 获取商品图片: offer_id[GLQFHTK-Blue] -> https://cdn1.ozone.ru/s3/multimedia-1-r/7281368883.jpg
+ozonApi.ts:1263 🖼️ 获取商品图片: offer_id[VI100-3/4] -> https://cdn1.ozone.ru/s3/multimedia-1-k/7249105424.jpg
+ozonApi.ts:1263 🖼️ 获取商品图片: offer_id[WBSJGB-chuan] -> https://cdn1.ozone.ru/s3/multimedia-1-p/7399097557.jpg
+ozonApi.ts:1263 🖼️ 获取商品图片: offer_id[CZYSKS-zaohong] -> https://cdn1.ozone.ru/s3/multimedia-1-q/7656444206.jpg
+ozonApi.ts:1263 🖼️ 获取商品图片: offer_id[YWFSQ-Smoke Go] -> https://cdn1.ozone.ru/s3/multimedia-1-z/7488354527.jpg
+ozonApi.ts:1263 🖼️ 获取商品图片: offer_id[NPWSBZ-White-200] -> https://cdn1.ozone.ru/s3/multimedia-1-4/7490990560.jpg
+ozonApi.ts:1263 🖼️ 获取商品图片: offer_id[NPWSBZ-Black-250] -> https://cdn1.ozone.ru/s3/multimedia-1-d/7490990497.jpg
+ozonApi.ts:1263 🖼️ 获取商品图片: offer_id[NPWSBZ-White-350] -> https://cdn1.ozone.ru/s3/multimedia-1-m/7490990506.jpg
+ozonApi.ts:1263 🖼️ 获取商品图片: offer_id[NPWSBZ-White-250] -> https://cdn1.ozone.ru/s3/multimedia-1-j/7490991007.jpg
+ozonApi.ts:1263 🖼️ 获取商品图片: offer_id[NPWSBZ-White-300] -> https://cdn1.ozone.ru/s3/multimedia-1-a/7490990602.jpg
+ozonApi.ts:1263 🖼️ 获取商品图片: offer_id[ET-ddc-baise] -> https://cdn1.ozone.ru/s3/multimedia-1-4/7605461236.jpg
+ozonApi.ts:1263 🖼️ 获取商品图片: offer_id[ET-ddc-huangse] -> https://cdn1.ozone.ru/s3/multimedia-1-f/7605459591.jpg
+ozonApi.ts:1263 🖼️ 获取商品图片: offer_id[XYQSJ] -> https://cdn1.ozone.ru/s3/multimedia-1-a/7601913982.jpg
+ozonApi.ts:1263 🖼️ 获取商品图片: offer_id[CZAZCG] -> https://cdn1.ozone.ru/s3/multimedia-1-5/7612282157.jpg
+ozonApi.ts:1263 🖼️ 获取商品图片: offer_id[CLC-40] -> https://cdn1.ozone.ru/s3/multimedia-1-d/7632557725.jpg
+ozonApi.ts:1263 🖼️ 获取商品图片: offer_id[SNH-0035-12-bai] -> https://cdn1.ozone.ru/s3/multimedia-1-7/7645693507.jpg
+ozonApi.ts:1263 🖼️ 获取商品图片: offer_id[STSN-B] -> https://cdn1.ozone.ru/s3/multimedia-1-d/7648736089.jpg
+ozonApi.ts:1263 🖼️ 获取商品图片: offer_id[P80-30.100-81] -> https://cdn1.ozone.ru/s3/multimedia-1-3/7648940271.jpg
+ozonApi.ts:1263 🖼️ 获取商品图片: offer_id[BHX-heisetiao] -> https://cdn1.ozone.ru/s3/multimedia-1-6/7671950826.jpg
+ozonApi.ts:1263 🖼️ 获取商品图片: offer_id[YTJ] -> https://cdn1.ozone.ru/s3/multimedia-1-c/7688068356.jpg
+ozonApi.ts:1263 🖼️ 获取商品图片: offer_id[AZSHH] -> https://cdn1.ozone.ru/s3/multimedia-1-w/7404585764.jpg
+ozonApi.ts:1263 🖼️ 获取商品图片: offer_id[LWJ-2346039232HVIAFVBFEVATXN] -> https://cdn1.ozone.ru/s3/multimedia-1-a/7827086998.jpg
+ozonApi.ts:1263 🖼️ 获取商品图片: offer_id[ESTWING-E3-16BLC] -> https://cdn1.ozone.ru/s3/multimedia-1-b/7921936991.jpg
+ozonApi.ts:1267 🖼️ 总计获取 39 个商品图片
+OrderManagementPage.tsx:203 🖼️ 获取店铺[铭心店铺] 55 个商品图片
+ozonApi.ts:1224 🖼️ 从API获取商品图片: 店铺[3:铭心店铺], 商品数: 55
+ozonApi.ts:1236 🖼️ API请求体: {
+  "filter": {
+    "offer_id": [
+      "KCXZZ",
+      "CYXST-3jie",
+      "CTTC-330",
+      "SY-chongqi",
+      "WBSJGB-chuan",
+      "CWJZJ",
+      "HQS-hei",
+      "JQFZJ-3",
+      "NPWSBZ-Black-250",
+      "XCQ-01",
+      "STSN-B",
+      "YWFSQ-Smoke Go",
+      "BHX-heisetiao",
+      "XYQSJ",
+      "TXWQKK-08",
+      "ET-ddc-huangse",
+      "DDHYX-tongyong",
+      "ET-ddc-yellow",
+      "SMG-DJ-TH 3028C",
+      "ZTQH-HULU-heise",
+      "GRMY-R-155",
+      "NPWSBZ-White-350",
+      "TXW-sanjiao-HS",
+      "CLC-40",
+      "ET-ddc-baise",
+      "VI100-3/4",
+      "CDQ-SMG-3168",
+      "NJBTQH-4/4hei",
+      "GLQFHTK-Blue",
+      "ET-ddc-white",
+      "P80-30.100-81",
+      "TXWQKK-01",
+      "NPWSBZ-White-200",
+      "NPWSBZ-White-300",
+      "XTQGH",
+      "ZYSKS-yin",
+      "CZAZCG",
+      "ET-ddc-red",
+      "CZYSKS-zaohong",
+      "SNH-0035-12-bai",
+      "NPWSBZ-White-250",
+      "AZSHH",
+      "ESTWING-E3-16BLC",
+      "XKTQH-moshabai",
+      "2580219316-ULFv",
+      "LGX",
+      "NPWSB-hei2-500",
+      "2432866769-QAky",
+      "2580446939-7g8j",
+      "LWJ-2346039232HVIAFVBFEVATXN",
+      "JTXGQ-ISO10",
+      "2530231959-CAxo",
+      "YTJ",
+      "2538340155-IWPO",
+      "2607401498-kDiY"
+    ],
+    "visibility": "ALL"
+  },
+  "limit": 55,
+  "sort_dir": "ASC"
+}
+ozonApi.ts:124 🔄 API请求: 店铺[3:铭心店铺] -> seller/v4/product/info/attributes
+ozonApi.ts:174 ✅ API响应成功: 店铺[3:铭心店铺] -> seller/v4/product/info/attributes
+ozonApi.ts:1248 🖼️ API响应: [
+  {
+    "id": 2395661930,
+    "barcode": "OZN2614051740",
+    "name": "Сумка для фотоаппарата на колёсиках, чехол-тележка для ручной клади",
+    "offer_id": "LGX",
+    "height": 200,
+    "depth": 500,
+    "width": 320,
+    "dimension_unit": "mm",
+    "weight": 5600,
+    "weight_unit": "g",
+    "description_category_id": 17028939,
+    "type_id": 91334,
+    "primary_image": "https://cdn1.ozone.ru/s3/multimedia-1-h/7409075957.jpg",
+    "model_info": {
+      "model_id": 329797016,
+      "count": 1
+    },
+    "images": [
+      "https://cdn1.ozone.ru/s3/multimedia-1-s/7409075968.jpg",
+      "https://cdn1.ozone.ru/s3/multimedia-1-g/7409075956.jpg",
+      "https://cdn1.ozone.ru/s3/multimedia-1-9/7409075985.jpg",
+      "https://cdn1.ozone.ru/s3/multimedia-1-e/7409075990.jpg",
+      "https://cdn1.ozone.ru/s3/multimedia-1-6/7409075982.jpg",
+      "https://cdn1.ozone.ru/s3/multimedia-1-l/7409075961.jpg",
+      "https://cdn1.ozone.ru/s3/multimedia-1-k/7409075960.jpg",
+      "https://cdn1.ozone.ru/s3/multimedia-1-x/7409075973.jpg",
+      "https://cdn1.ozone.ru/s3/multimedia-1-z/7409075975.jpg",
+      "https://cdn1.ozone.ru/s3/multimedia-1-v/7409075971.jpg",
+      "https://cdn1.ozone.ru/s3/multimedia-1-7/7384802191.jpg"
+    ],
+    "pdf_list": [],
+    "attributes": [
+      {
+        "id": 85,
+        "complex_id": 0,
+        "values": [
+          {
+            "dictionary_value_id": 126745801,
+            "value": "Нет бренда"
+          }
+        ]
+      },
+      {
+        "id": 9048,
+        "complex_id": 0,
+        "values": [
+          {
+            "dictionary_value_id": 0,
+            "value": "LGX"
+          }
+        ]
+      },
+      {
+        "id": 4191,
+        "complex_id": 0,
+        "values": [
+          {
+            "dictionary_value_id": 0,
+            "value": "Путешествуйте с вашей фототехникой легко и безопасно с нашей сумкой для фотоаппарата на колёсиках! Этот чехол-тележка идеально подходит для авиаперелётов в качестве ручной клади. Он обеспечивает надёжную защиту вашей ценной аппаратуры и удобство перемещения, куда бы вы ни отправились.\n\nОсновные особенности\nУниверсальность: Используйте сумку как удобную тележку на колёсиках для лёгкой транспортировки или как сумку через плечо для быстрого доступа.\n\nНадёжная защита: Прочный корпус и мягкие внутренние отсеки надёжно защитят вашу камеру, объективы и другие аксессуары от ударов и повреждений.\n\nУдобство ручной клади: Компактные размеры чехла позволяют без проблем взять его с собой в салон самолёта, избегая рисков, связанных с сдачей багажа.\n\nПродуманный дизайн: Снабжён удобной выдвижной ручкой и колёсиками для лёгкой маневренности, а также плечевым ремнем для комфортного ношения."
+          }
+        ]
+      },
+      {
+        "id": 11254,
+        "complex_id": 0,
+        "values": [
+          {
+            "dictionary_value_id": 0,
+            "value": "{\n  \"content\": [\n    {\n      \"widgetName\": \"raShowcase\",\n      \"type\": \"roll\",\n      \"blocks\": [\n        {\n          \"imgLink\": \"\",\n          \"img\": {\n            \"src\": \"https://cdn1.ozone.ru/s3/multimedia-1-s/7409075968.jpg\",\n            \"srcMobile\": \"https://cdn1.ozone.ru/s3/multimedia-1-s/7409075968.jpg\",\n            \"alt\": \"\",\n            \"position\": \"width_full\",\n            \"positionMobile\": \"width_full\",\n            \"widthMobile\": 1077,\n            \"heightMobile\": 1437\n          }\n        }\n      ]\n    },\n    {\n      \"widgetName\": \"raShowcase\",\n      \"type\": \"roll\",\n      \"blocks\": [\n        {\n          \"imgLink\": \"\",\n          \"img\": {\n            \"src\": \"https://cdn1.ozone.ru/s3/multimedia-1-g/7409075956.jpg\",\n            \"srcMobile\": \"https://cdn1.ozone.ru/s3/multimedia-1-g/7409075956.jpg\",\n            \"alt\": \"\",\n            \"position\": \"width_full\",\n            \"positionMobile\": \"width_full\",\n            \"widthMobile\": 1077,\n            \"heightMobile\": 1437\n          }\n        }\n      ]\n    },\n    {\n      \"widgetName\": \"raShowcase\",\n      \"type\": \"roll\",\n      \"blocks\": [\n        {\n          \"imgLink\": \"\",\n          \"img\": {\n            \"src\": \"https://cdn1.ozone.ru/s3/multimedia-1-9/7409075985.jpg\",\n            \"srcMobile\": \"https://cdn1.ozone.ru/s3/multimedia-1-9/7409075985.jpg\",\n            \"alt\": \"\",\n            \"position\": \"width_full\",\n            \"positionMobile\": \"width_full\",\n            \"widthMobile\": 1079,\n            \"heightMobile\": 1439\n          }\n        }\n      ]\n    },\n    {\n      \"widgetName\": \"raShowcase\",\n      \"type\": \"roll\",\n      \"blocks\": [\n        {\n          \"imgLink\": \"\",\n          \"img\": {\n            \"src\": \"https://cdn1.ozone.ru/s3/multimedia-1-e/7409075990.jpg\",\n            \"srcMobile\": \"https://cdn1.ozone.ru/s3/multimedia-1-e/7409075990.jpg\",\n            \"alt\": \"\",\n            \"position\": \"width_full\",\n            \"positionMobile\": \
+ozonApi.ts:1263 🖼️ 获取商品图片: offer_id[LGX] -> https://cdn1.ozone.ru/s3/multimedia-1-h/7409075957.jpg
+ozonApi.ts:1263 🖼️ 获取商品图片: offer_id[YTJ] -> https://cdn1.ozone.ru/s3/multimedia-1-p/7796458213.jpg
+ozonApi.ts:1263 🖼️ 获取商品图片: offer_id[JTXGQ-ISO10] -> https://cdn1.ozone.ru/s3/multimedia-1-k/7801667804.jpg
+ozonApi.ts:1263 🖼️ 获取商品图片: offer_id[LWJ-2346039232HVIAFVBFEVATXN] -> https://cdn1.ozone.ru/s3/multimedia-1-t/7827030209.jpg
+ozonApi.ts:1263 🖼️ 获取商品图片: offer_id[NPWSB-hei2-500] -> https://cdn1.ozone.ru/s3/multimedia-1-z/7831649231.jpg
+ozonApi.ts:1263 🖼️ 获取商品图片: offer_id[2432866769-QAky] -> https://cdn1.ozone.ru/s3/multimedia-1-8/7622943740.jpg
+ozonApi.ts:1263 🖼️ 获取商品图片: offer_id[2580446939-7g8j] -> https://cdn1.ozone.ru/s3/multimedia-1-y/7752976846.jpg
+ozonApi.ts:1263 🖼️ 获取商品图片: offer_id[2580219316-ULFv] -> https://cdn1.ozone.ru/s3/multimedia-1-5/7752901757.jpg
+ozonApi.ts:1263 🖼️ 获取商品图片: offer_id[2530231959-CAxo] -> https://cdn1.ozone.ru/s3/multimedia-1-n/7247475455.jpg
+ozonApi.ts:1263 🖼️ 获取商品图片: offer_id[2538340155-IWPO] -> https://cdn1.ozone.ru/s3/multimedia-1-w/wc1200/7437900668.jpg
+ozonApi.ts:1263 🖼️ 获取商品图片: offer_id[2607401498-kDiY] -> https://cdn1.ozone.ru/s3/multimedia-1-2/7705561430.jpg
+ozonApi.ts:1267 🖼️ 总计获取 11 个商品图片
+OrderManagementPage.tsx:214 🖼️ 总计获取 55 个商品图片
+OrderManagementPage.tsx:353 📦 加载店铺缓存数据: 船舶(1), Lingrun店铺(2), 铭心店铺(3)
+orderCacheManager.ts:264 📦 订单缓存命中: orders_1_qthlwk, 数据时间: 2025/9/5 13:17:49
+OrderManagementPage.tsx:402 📦 店铺[船舶]缓存命中: 8 个订单
+orderCacheManager.ts:264 📦 订单缓存命中: orders_2_qthlwk, 数据时间: 2025/9/5 13:17:49
+OrderManagementPage.tsx:402 📦 店铺[Lingrun店铺]缓存命中: 49 个订单
+orderCacheManager.ts:264 📦 订单缓存命中: orders_3_qthlwk, 数据时间: 2025/9/5 13:17:50
+OrderManagementPage.tsx:402 📦 店铺[铭心店铺]缓存命中: 15 个订单
+OrderManagementPage.tsx:412 📦 总计加载 72 个订单，3/3 店铺有缓存
+OrderDetailModal.tsx?t=1757049475636:35 🔍 获取订单详细信息: 95005223-0014-1
+ozonApi.ts:124 🔄 API请求: 店铺[3:铭心店铺] -> seller/v3/posting/fbs/get
+ozonApi.ts:174 ✅ API响应成功: 店铺[3:铭心店铺] -> seller/v3/posting/fbs/get
+OrderDetailModal.tsx?t=1757049475636:37 详细订单信息: Object
+OrderDetailModal.tsx?t=1757049475636:38 客户信息: Object
+OrderDetailModal.tsx?t=1757049475636:39 地址信息: undefined
+OrderDetailModal.tsx?t=1757049475636:40 配送方式: Object
+OrderManagementPage.tsx:353 📦 加载店铺缓存数据: 船舶(1), Lingrun店铺(2), 铭心店铺(3)
+orderCacheManager.ts:264 📦 订单缓存命中: orders_1_qthlwk, 数据时间: 2025/9/5 13:17:49
+OrderManagementPage.tsx:402 📦 店铺[船舶]缓存命中: 8 个订单
+orderCacheManager.ts:264 📦 订单缓存命中: orders_2_qthlwk, 数据时间: 2025/9/5 13:17:49
+OrderManagementPage.tsx:402 📦 店铺[Lingrun店铺]缓存命中: 49 个订单
+orderCacheManager.ts:264 📦 订单缓存命中: orders_3_qthlwk, 数据时间: 2025/9/5 13:17:50
+OrderManagementPage.tsx:402 📦 店铺[铭心店铺]缓存命中: 15 个订单
+OrderManagementPage.tsx:412 📦 总计加载 72 个订单，3/3 店铺有缓存
+OrderDetailModal.tsx:32 🔍 获取订单详细信息: 95005223-0014-1
+ozonApi.ts:124 🔄 API请求: 店铺[3:铭心店铺] -> seller/v3/posting/fbs/get
+ozonApi.ts:174 ✅ API响应成功: 店铺[3:铭心店铺] -> seller/v3/posting/fbs/get
+OrderDetailModal.tsx:34 详细订单信息: Objectadditional_data: []addressee: {name: 'Константин Ивин ', phone: ''}analytics_data: {region: 'Московская Область', city: 'Зарайск', delivery_type: 'PVZ', is_premium: true, payment_type_group_name: 'Ozon Карта', …}available_actions: (6) ['cancel', 'click_track_number', 'has_barcode_for_printing', 'label_download', 'label_download_big', 'label_download_small']barcodes: nullcancellation: {cancel_reason_id: 0, cancel_reason: '', cancellation_type: '', cancelled_after_ship: false, affect_cancellation_rating: false, …}courier: nullcustomer: {customer_id: 95005223, customer_email: '', phone: '', address: {…}, name: 'Константин Ивин'}delivering_date: nulldelivery_method: {id: 7982678, name: 'CEL Economy Small  CEL Economy Small PUDO CEL 经济轻小件到点 Хэби', warehouse_id: 1020003219602000, warehouse: 'CEL慢仓', tpl_provider_id: 1168, …}delivery_price: "0.00"destination_place_id: 0destination_place_name: ""fact_delivery_date: nullfinancial_data: {products: Array(1), cluster_from: '', cluster_to: ''}in_process_at: "2025-09-04T22:35:50Z"is_express: falseis_multibox: falseis_presortable: falselegal_info: {company_name: '', inn: '', kpp: ''}multi_box_qty: 1optional: {products_with_possible_mandatory_mark: Array(0)}order_id: 31003002599order_number: "95005223-0014"parent_posting_number: ""pickup_code_verified_at: nullposting_number: "95005223-0014-1"previous_substatus: "posting_awaiting_registration"product_exemplars: {products: Array(1)}products: [{…}]provider_status: ""prr_option: {code: '', price: '', currency_code: 'CNY', floor: ''}related_postings: nullrelated_weight_postings: []requirements: {products_requiring_gtd: Array(0), products_requiring_country: Array(0), products_requiring_mandatory_mark: Array(0), products_requiring_rnpt: Array(0), products_requiring_jw_uin: Array(0), …}shipment_date: "2025-09-10T09:00:00Z"status: "awaiting_deliver"substatus: "posting_registered"tariffication: {current_tariff_rate: 0, current_tariff_type: '', current_tariff_charge: '', current_tariff_charge_currency_code: '', next_tariff_rate: 0, …}tpl_integration_type: "aggregator"tracking_number: "95005223-0014-1"[[Prototype]]: Object
+OrderDetailModal.tsx:35 客户信息: Objectaddress: {address_tail: 'Россия, Московская область, Зарайск, Ленинская улица, 42', city: 'Зарайск', comment: '', country: 'Россия', district: '', …}customer_email: ""customer_id: 95005223name: "Константин Ивин"phone: ""[[Prototype]]: Objectconstructor: ƒ Object()hasOwnProperty: ƒ hasOwnProperty()isPrototypeOf: ƒ isPrototypeOf()propertyIsEnumerable: ƒ propertyIsEnumerable()toLocaleString: ƒ toLocaleString()toString: ƒ toString()valueOf: ƒ valueOf()__defineGetter__: ƒ __defineGetter__()__defineSetter__: ƒ __defineSetter__()__lookupGetter__: ƒ __lookupGetter__()__lookupSetter__: ƒ __lookupSetter__()__proto__: （…）get __proto__: ƒ __proto__()set __proto__: ƒ __proto__()
+OrderDetailModal.tsx:36 地址信息: undefined
+OrderDetailModal.tsx:37 配送方式: Objectid: 7982678name: "CEL Economy Small  CEL Economy Small PUDO CEL 经济轻小件到点 Хэби"tpl_provider: "CEL Economy Small "tpl_provider_id: 1168warehouse: "CEL慢仓"warehouse_id: 1020003219602000[[Prototype]]: Objectconstructor: ƒ Object()hasOwnProperty: ƒ hasOwnProperty()isPrototypeOf: ƒ isPrototypeOf()propertyIsEnumerable: ƒ propertyIsEnumerable()toLocaleString: ƒ toLocaleString()toString: ƒ toString()valueOf: ƒ valueOf()__defineGetter__: ƒ __defineGetter__()__defineSetter__: ƒ __defineSetter__()__lookupGetter__: ƒ __lookupGetter__()__lookupSetter__: ƒ __lookupSetter__()__proto__: （…）get __proto__: ƒ __proto__()set __proto__: ƒ __proto__()
+OrderDetailModal.tsx:38 所有字段: Array(41)0: "posting_number"1: "order_id"2: "order_number"3: "status"4: "delivery_method"5: "tracking_number"6: "tpl_integration_type"7: "in_process_at"8: "shipment_date"9: "delivering_date"10: "provider_status"11: "delivery_price"12: "cancellation"13: "customer"14: "addressee"15: "products"16: "barcodes"17: "analytics_data"18: "financial_data"19: "additional_data"20: "is_express"21: "requirements"22: "product_exemplars"23: "courier"24: "parent_posting_number"25: "related_postings"26: "available_actions"27: "multi_box_qty"28: "is_multibox"29: "substatus"30: "previous_substatus"31: "prr_option"32: "tariffication"33: "destination_place_id"34: "destination_place_name"35: "is_presortable"36: "pickup_code_verified_at"37: "optional"38: "fact_delivery_date"39: "legal_info"40: "related_weight_postings"length: 41[[Prototype]]: Array(0)
